@@ -6,7 +6,7 @@
 /*   By: rocherka <rocherka@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/28 12:23:09 by rocherka          #+#    #+#             */
-/*   Updated: 2026/11/08 20:21:36 by rocherka         ###   ########.fr       */
+/*   Updated: 2026/11/09 07:38:26 by rocherka         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -69,6 +69,8 @@ char	*ft_itoa(int n)
 	new_n = (long) n;
 	len = ft_count(new_n);
 	nbr = ft_allocate(len, new_n);
+	if (!nbr)
+		return (NULL);
 	ft_fill_p(nbr, new_n, len);
 	return (nbr);
 }
